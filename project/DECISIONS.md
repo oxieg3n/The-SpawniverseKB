@@ -20,7 +20,9 @@ Recorded December 9, 2026. These decisions supersede conflicting historical prop
 
 ## Decision ownership
 
-Assistant owns factual editorial content and private operations. Codex owns deployable site code and scoped integration. Record the editorial KB commit alongside the production commit when content is promoted. Reconcile concurrent changes rather than overwriting a moving branch.
+**Current owner correction (Dec 9):** Assistant builds, tests, and integrates this website directly. Do not dispatch a separate Codex handoff. `instructions/CODEX.md` is retained as the technical checklist; the approved design and exact routes are unchanged.
+
+Assistant owns factual editorial content and private operations. Assistant also owns the deployable site code and scoped integration for this build. Record the editorial KB commit alongside the production commit when content is promoted. Reconcile concurrent changes rather than overwriting a moving branch.
 
 ## Superseded items
 

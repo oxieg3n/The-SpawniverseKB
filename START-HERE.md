@@ -13,6 +13,8 @@ Read this file when returning to the project. Continue from current evidence and
 
 ## Current website assignment
 
+**Current owner correction (Dec 9):** Assistant builds, tests, and integrates this website directly. Do not dispatch a separate Codex handoff. `instructions/CODEX.md` is retained as the technical checklist; the approved design and exact routes are unchanged.
+
 Use [BUILD-SPEC](website/BUILD-SPEC.md), [ARCHITECTURE](website/ARCHITECTURE.md), [CLOCK-SPEC](website/CLOCK-SPEC.md), [CONTENT-MODEL](website/CONTENT-MODEL.md), and [ACCEPTANCE](website/ACCEPTANCE.md). The prepared [guide](content/reading-guide.html) is an editorial source to promote into the existing site's public route, with a recorded source commit. It is not evidence of a deployed page.
 
 The homepage and guide may be built in parallel with existing channel release checks. A functional guide can launch before the full decorative homepage if that resolves a promised viewer destination sooner. Keep both at the selected canonical paths.
