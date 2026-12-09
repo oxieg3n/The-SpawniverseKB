@@ -1,0 +1,291 @@
+{
+  "schema": "spawniverse-skill-research-v2",
+  "research_date": "2026-12-09",
+  "artifact_type": "research evidence; not an installation lock or activation receipt",
+  "method": "Read-only review of exact source files and applicable licenses. No repository code executed. Digests are SHA-256 over fetched UTF-8 text; Git blob SHAs are separate.",
+  "selected_packages": [
+    {
+      "identity": "coreyhaines31/marketingskills:content-strategy",
+      "commit": "911ac974ec2f6891e99622f6fa4b5233fde86878",
+      "entrypoint": "skills/content-strategy/SKILL.md",
+      "status": "inspected; instruction-only adaptation; not installed",
+      "license": "MIT; root LICENSE inspected",
+      "scope": "Prose planning plus content-distribution reference. Headless CMS companion inspected, but its downstream integration branches are conditional and not audited.",
+      "runtime_tested": false
+    },
+    {
+      "identity": "coreyhaines31/marketingskills:copywriting",
+      "commit": "911ac974ec2f6891e99622f6fa4b5233fde86878",
+      "entrypoint": "skills/copywriting/SKILL.md",
+      "status": "selected text closure inspected; not installed",
+      "license": "MIT; root LICENSE inspected",
+      "scope": "Entrypoint and three prose companions; website implementation and publication excluded.",
+      "runtime_tested": false
+    },
+    {
+      "identity": "blader/humanizer:humanizer",
+      "commit": "a32f24407364c74c812b43c15926d638bee1e072",
+      "entrypoint": "SKILL.md",
+      "status": "text package inspected; not installed",
+      "license": "MIT; LICENSE inspected",
+      "scope": "Entrypoint and license; optional scripts/plugins not activated or audited.",
+      "runtime_tested": false
+    },
+    {
+      "identity": "sergebulaev/youtube-skills:yt-audience-insights",
+      "commit": "ace74da11c417d112fe787c68d7982f525cf048e",
+      "entrypoint": "skills/yt-audience-insights/SKILL.md",
+      "status": "supplied-data text workflow inspected; not installed",
+      "license": "MIT; LICENSE inspected",
+      "scope": "Entrypoint, root routing context, and five shared references plus root SKILL.md. Python client, credentials, installation and uploader excluded.",
+      "runtime_tested": false
+    },
+    {
+      "identity": "anthropics/skills:frontend-design",
+      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "entrypoint": "skills/frontend-design/SKILL.md",
+      "status": "entrypoint and own license inspected; not installed",
+      "license": "Apache-2.0; skills/frontend-design/LICENSE.txt",
+      "scope": "Text design and implementation workflow; no runtime dependencies executed",
+      "runtime_tested": false,
+      "evidence": "WEBSITE-SKILLS.md"
+    },
+    {
+      "identity": "nextlevelbuilder/ui-ux-pro-max-skill:ui-ux-pro-max",
+      "commit": "9ea32acb021f2a8cc1389cc941f9219c75d16e8e",
+      "entrypoint": ".claude/skills/ui-ux-pro-max/SKILL.md",
+      "status": "entrypoint, both required companions, root license and installer metadata inspected; not installed",
+      "license": "MIT; root LICENSE",
+      "scope": "Web text-reference review; complete executable search closure unreviewed and not run",
+      "runtime_tested": false,
+      "evidence": "WEBSITE-SKILLS.md"
+    }
+  ],
+  "source_files": [
+    {
+      "repository": "coreyhaines31/marketingskills",
+      "commit": "911ac974ec2f6891e99622f6fa4b5233fde86878",
+      "path": "skills/content-strategy/SKILL.md",
+      "source_url": "https://github.com/coreyhaines31/marketingskills/blob/911ac974ec2f6891e99622f6fa4b5233fde86878/skills/content-strategy/SKILL.md",
+      "git_blob_sha": "61a9c7ad6dd9ec215d28f8bfe72820ab3f6a1023",
+      "reviewed": true,
+      "role": "selected-marketing-text",
+      "sha256": "6bc1c8df711a6c9466e312dca9c99a895bd76989b7a52d0f39dca340db3bc5f5",
+      "utf8_bytes": 19040
+    },
+    {
+      "repository": "coreyhaines31/marketingskills",
+      "commit": "911ac974ec2f6891e99622f6fa4b5233fde86878",
+      "path": "skills/content-strategy/references/content-distribution.md",
+      "source_url": "https://github.com/coreyhaines31/marketingskills/blob/911ac974ec2f6891e99622f6fa4b5233fde86878/skills/content-strategy/references/content-distribution.md",
+      "git_blob_sha": "6f4a3c38a15e9949727ebcf621f0054710a02a83",
+      "reviewed": true,
+      "role": "selected-marketing-text",
+      "sha256": "1861a1aab0627ab29c279000879a9889242da1ba85e677acdc759c66a6241778",
+      "utf8_bytes": 5576
+    },
+    {
+      "repository": "coreyhaines31/marketingskills",
+      "commit": "911ac974ec2f6891e99622f6fa4b5233fde86878",
+      "path": "skills/content-strategy/references/headless-cms.md",
+      "source_url": "https://github.com/coreyhaines31/marketingskills/blob/911ac974ec2f6891e99622f6fa4b5233fde86878/skills/content-strategy/references/headless-cms.md",
+      "git_blob_sha": "fa01433bf3b29a33fef40c3a580a6087495d3fcc",
+      "reviewed": true,
+      "role": "selected-marketing-text",
+      "sha256": "efc796ae9596d1efcb876683db2d9b7c10c83e76e1cb69e527097907d5b4fc3f",
+      "utf8_bytes": 8583
+    },
+    {
+      "repository": "coreyhaines31/marketingskills",
+      "commit": "911ac974ec2f6891e99622f6fa4b5233fde86878",
+      "path": "skills/copywriting/SKILL.md",
+      "source_url": "https://github.com/coreyhaines31/marketingskills/blob/911ac974ec2f6891e99622f6fa4b5233fde86878/skills/copywriting/SKILL.md",
+      "git_blob_sha": "6a502950696c69d6d264d889c9f78bad044963f6",
+      "reviewed": true,
+      "role": "selected-marketing-text",
+      "sha256": "209ca5af0bd4ee9564167ceb2d7e30f7a04da9da5a95c6f533a664469475a3c1",
+      "utf8_bytes": 18615
+    },
+    {
+      "repository": "coreyhaines31/marketingskills",
+      "commit": "911ac974ec2f6891e99622f6fa4b5233fde86878",
+      "path": "skills/copywriting/references/ai-tells.md",
+      "source_url": "https://github.com/coreyhaines31/marketingskills/blob/911ac974ec2f6891e99622f6fa4b5233fde86878/skills/copywriting/references/ai-tells.md",
+      "git_blob_sha": "8202a2714de0ef8aa16ca07f0867478f33fa4461",
+      "reviewed": true,
+      "role": "selected-marketing-text",
+      "sha256": "42b841f27084ffcb6bcb770e4a2d5efd614fe7987842725404d10fcbbceea903",
+      "utf8_bytes": 21032
+    },
+    {
+      "repository": "coreyhaines31/marketingskills",
+      "commit": "911ac974ec2f6891e99622f6fa4b5233fde86878",
+      "path": "skills/copywriting/references/copy-frameworks.md",
+      "source_url": "https://github.com/coreyhaines31/marketingskills/blob/911ac974ec2f6891e99622f6fa4b5233fde86878/skills/copywriting/references/copy-frameworks.md",
+      "git_blob_sha": "a902850cb233de9c37b3e7c9d5d6f11f75ff658f",
+      "reviewed": true,
+      "role": "selected-marketing-text",
+      "sha256": "d5c15516c71cbd0cd5e5adc0d0ebb64b78b1b425281c3c7a1f08bbb4af54a6bf",
+      "utf8_bytes": 14399
+    },
+    {
+      "repository": "coreyhaines31/marketingskills",
+      "commit": "911ac974ec2f6891e99622f6fa4b5233fde86878",
+      "path": "skills/copywriting/references/natural-transitions.md",
+      "source_url": "https://github.com/coreyhaines31/marketingskills/blob/911ac974ec2f6891e99622f6fa4b5233fde86878/skills/copywriting/references/natural-transitions.md",
+      "git_blob_sha": "5fba31a5d3bf0f35a9cc62605af5ceaa454a6186",
+      "reviewed": true,
+      "role": "selected-marketing-text",
+      "sha256": "9bd61b0de5be2c4de4ce130c68236b4f290b12737823827a458bb2b4c8584683",
+      "utf8_bytes": 5561
+    },
+    {
+      "repository": "coreyhaines31/marketingskills",
+      "commit": "911ac974ec2f6891e99622f6fa4b5233fde86878",
+      "path": "LICENSE",
+      "source_url": "https://github.com/coreyhaines31/marketingskills/blob/911ac974ec2f6891e99622f6fa4b5233fde86878/LICENSE",
+      "git_blob_sha": "7c48dd638a9ebed49a8ef0c0c4eea90105381cdf",
+      "reviewed": true,
+      "role": "selected-marketing-text",
+      "sha256": "b70d71e24e40fce5da8f4b6f9cd862096a048e433db7f3c8cac5e348e6d34591",
+      "utf8_bytes": 1069
+    },
+    {
+      "repository": "blader/humanizer",
+      "commit": "a32f24407364c74c812b43c15926d638bee1e072",
+      "path": "SKILL.md",
+      "source_url": "https://github.com/blader/humanizer/blob/a32f24407364c74c812b43c15926d638bee1e072/SKILL.md",
+      "git_blob_sha": "bc51a89764e96c0178c707a2a7158d8dca4e6920",
+      "reviewed": true,
+      "role": "selected-humanizer",
+      "sha256": "3013910ef5433dab12f0d2b86d9cf9e3421a253ef986518a68ef07aa29629bdc",
+      "utf8_bytes": 33628
+    },
+    {
+      "repository": "blader/humanizer",
+      "commit": "a32f24407364c74c812b43c15926d638bee1e072",
+      "path": "LICENSE",
+      "source_url": "https://github.com/blader/humanizer/blob/a32f24407364c74c812b43c15926d638bee1e072/LICENSE",
+      "git_blob_sha": "625297fb778f32eb39d3a5b97e3e3b611b7304d6",
+      "reviewed": true,
+      "role": "selected-humanizer",
+      "sha256": "4ac4810254ab36d45419141aeb8e69bf50652cfafe5b2dab947d06d44e5cbf96",
+      "utf8_bytes": 1066
+    },
+    {
+      "repository": "sergebulaev/youtube-skills",
+      "commit": "ace74da11c417d112fe787c68d7982f525cf048e",
+      "path": "skills/yt-audience-insights/SKILL.md",
+      "source_url": "https://github.com/sergebulaev/youtube-skills/blob/ace74da11c417d112fe787c68d7982f525cf048e/skills/yt-audience-insights/SKILL.md",
+      "git_blob_sha": "e1eee6ac2508cfbced41fb313c5312d007063862",
+      "reviewed": true,
+      "role": "selected-supplied-data-fallback",
+      "sha256": "25ed687af87b69b0a09afc1d0f9282e4b3cf6f158604fe65717e69dc9b4407f5",
+      "utf8_bytes": 6009
+    },
+    {
+      "repository": "sergebulaev/youtube-skills",
+      "commit": "ace74da11c417d112fe787c68d7982f525cf048e",
+      "path": "SKILL.md",
+      "source_url": "https://github.com/sergebulaev/youtube-skills/blob/ace74da11c417d112fe787c68d7982f525cf048e/SKILL.md",
+      "git_blob_sha": "a743d393c6cccbd546453849557713ef88d37e1d",
+      "reviewed": true,
+      "role": "selected-supplied-data-fallback",
+      "sha256": "a3c8c44dedd46a631f6d2403d3395d06220d7ba0b08fb87ce3ecbdf8763c1334",
+      "utf8_bytes": 3414
+    },
+    {
+      "repository": "sergebulaev/youtube-skills",
+      "commit": "ace74da11c417d112fe787c68d7982f525cf048e",
+      "path": "LICENSE",
+      "source_url": "https://github.com/sergebulaev/youtube-skills/blob/ace74da11c417d112fe787c68d7982f525cf048e/LICENSE",
+      "git_blob_sha": "6170859542913d403316ed4556e43d6f31d97512",
+      "reviewed": true,
+      "role": "selected-supplied-data-fallback",
+      "sha256": "1a21cf7c208981ef516dcf2edb4517dab907b8dc94c2cfc523565c794ea8e148",
+      "utf8_bytes": 1070
+    },
+    {
+      "repository": "sergebulaev/youtube-skills",
+      "commit": "ace74da11c417d112fe787c68d7982f525cf048e",
+      "path": "references/voice-rules.md",
+      "source_url": "https://github.com/sergebulaev/youtube-skills/blob/ace74da11c417d112fe787c68d7982f525cf048e/references/voice-rules.md",
+      "git_blob_sha": "491867ec6ad007a40d7c44b4c2741fecbe75daba",
+      "reviewed": true,
+      "role": "selected-supplied-data-fallback",
+      "sha256": "050db7ee555f31ad134d3eaf85a2f0f4896b6f483bf2dd04772253ba4e368502",
+      "utf8_bytes": 6288
+    },
+    {
+      "repository": "sergebulaev/youtube-skills",
+      "commit": "ace74da11c417d112fe787c68d7982f525cf048e",
+      "path": "references/operating-rules.md",
+      "source_url": "https://github.com/sergebulaev/youtube-skills/blob/ace74da11c417d112fe787c68d7982f525cf048e/references/operating-rules.md",
+      "git_blob_sha": "85efaffd9ecde9d33495397223cefd82cc2f469b",
+      "reviewed": true,
+      "role": "selected-supplied-data-fallback",
+      "sha256": "fd6c8ab193d02991497e4afa3702b294af60aa68e8a41580176304c38e671e38",
+      "utf8_bytes": 5288
+    },
+    {
+      "repository": "sergebulaev/youtube-skills",
+      "commit": "ace74da11c417d112fe787c68d7982f525cf048e",
+      "path": "references/untrusted-content.md",
+      "source_url": "https://github.com/sergebulaev/youtube-skills/blob/ace74da11c417d112fe787c68d7982f525cf048e/references/untrusted-content.md",
+      "git_blob_sha": "ad8499c808bbc5b36cb15283f803bade1efcc324",
+      "reviewed": true,
+      "role": "selected-supplied-data-fallback",
+      "sha256": "f770c33de809c4ac8f877318bf5a7f4874cc7b95c27202aeca2fecb98c2d78ef",
+      "utf8_bytes": 2822
+    },
+    {
+      "repository": "sergebulaev/youtube-skills",
+      "commit": "ace74da11c417d112fe787c68d7982f525cf048e",
+      "path": "references/source-grounding.md",
+      "source_url": "https://github.com/sergebulaev/youtube-skills/blob/ace74da11c417d112fe787c68d7982f525cf048e/references/source-grounding.md",
+      "git_blob_sha": "562d6580d98f5583ecb73a24c6f6c433660783a2",
+      "reviewed": true,
+      "role": "selected-supplied-data-fallback",
+      "sha256": "38e0626dc02f37022581e25a712967f5fcf7ef789b66527ca72ea030b382edc4",
+      "utf8_bytes": 1889
+    },
+    {
+      "repository": "sergebulaev/youtube-skills",
+      "commit": "ace74da11c417d112fe787c68d7982f525cf048e",
+      "path": "references/memory.md",
+      "source_url": "https://github.com/sergebulaev/youtube-skills/blob/ace74da11c417d112fe787c68d7982f525cf048e/references/memory.md",
+      "git_blob_sha": "80cc42b5ba0a39c76c5c201a5b10b5b01fb8197f",
+      "reviewed": true,
+      "role": "selected-supplied-data-fallback",
+      "sha256": "bbf6c02cbff16668d214fc8b3dc90b465f296f80fec6340f3dfc6d9357317196",
+      "utf8_bytes": 7570
+    }
+  ],
+  "repositories": [
+    {
+      "repo": "coreyhaines31/marketingskills",
+      "id": "1135212071",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public",
+      "error": false
+    },
+    {
+      "repo": "blader/humanizer",
+      "id": "1136666433",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public",
+      "error": false
+    },
+    {
+      "repo": "sergebulaev/youtube-skills",
+      "id": "1286762463",
+      "default_branch": "main",
+      "archived": false,
+      "visibility": "public",
+      "error": false
+    }
+  ],
+  "migration_note": "Original v1 bytes retained in the private dated project archive; this current register corrects the reference count and adds website selections. Website source Git blobs are documented in WEBSITE-SKILLS.md; no unmeasured SHA-256 digest is asserted."
+}

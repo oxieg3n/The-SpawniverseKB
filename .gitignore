@@ -1,0 +1,17 @@
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+node_modules/
+.cache/
+tmp/
+private/
+operations/
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.zip
+*.har
+playwright/.auth/
