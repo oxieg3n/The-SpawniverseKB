@@ -27,6 +27,10 @@ Verify the actual live guide signed out, including each outgoing link and the in
 
 Give each new video one specific reason to visit The Alley. Immediately after the hook, include the canonical fan site: https://oxieg3n.com/TheSpawniverse. If the video explicitly promises the reading guide, use its directly verified URL instead: https://oxieg3n.com/TheSpawniverse/reading-guide/. Keep source credits and existing Related Video links. YouTube Shorts descriptions display the URL but do not make it clickable; refer to the channel profile link only if that link is already present and verified. This is a forward-only metadata rule, not a backfill or a new posting schedule.
 
+## Keep Character Dossiers in episode order
+
+After the corresponding Spawniverse YouTube story is confirmed public, add characters introduced by the comics it covers. Do not publish dossiers ahead of the series or reveal later events. Each new dossier uses a tight, legible crop of the **actual comic art**, credited with its issue and accompanied by original commentary, alt text, a publisher link and a verified episode link where available. Reuse checked production crops. Never substitute generated or placeholder art; keep the draft private and ask for the specific missing portrait. Maintain the existing grid and publish only scoped changes via the production repository’s normal review and deployment workflow.
+
 ## Storage on every session
 
 - Public guides, sourced educational material, reusable templates and original/cleared web assets: this repo in `content/`, `research/`, `templates/`, or the documented website asset source directory.
