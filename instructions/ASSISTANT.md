@@ -23,6 +23,10 @@ Codex implements in the production repository. Keep the KB guide as the editable
 
 Verify the actual live guide signed out, including each outgoing link and the intended video CTA route. A GitHub-rendered source file, attachment, local preview, or protected preview is not a live viewer destination. Once public, update relevant video metadata within existing authority. Read the private release plan for dependencies and avoid duplicate uploads or queue entries.
 
+## Video descriptions and Reel captions
+
+Give each new video one specific reason to visit The Alley. Immediately after the hook, include the canonical fan site: https://oxieg3n.com/TheSpawniverse. If the video explicitly promises the reading guide, use its directly verified URL instead: https://oxieg3n.com/TheSpawniverse/reading-guide/. Keep source credits and existing Related Video links. YouTube Shorts descriptions display the URL but do not make it clickable; refer to the channel profile link only if that link is already present and verified. This is a forward-only metadata rule, not a backfill or a new posting schedule.
+
 ## Storage on every session
 
 - Public guides, sourced educational material, reusable templates and original/cleared web assets: this repo in `content/`, `research/`, `templates/`, or the documented website asset source directory.
