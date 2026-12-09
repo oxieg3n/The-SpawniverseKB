@@ -29,7 +29,7 @@ Give each new video one specific reason to visit The Alley. Immediately after th
 
 ## Keep Character Dossiers in episode order
 
-After the corresponding Spawniverse YouTube story is confirmed public, add characters introduced by the comics it covers. Do not publish dossiers ahead of the series or reveal later events. Each new dossier uses a tight, legible crop of the **actual comic art**, credited with its issue and accompanied by original commentary, alt text, a publisher link and a verified episode link where available. Reuse checked production crops. Never substitute generated or placeholder art; keep the draft private and ask for the specific missing portrait. Maintain the existing grid and publish only scoped changes via the production repository’s normal review and deployment workflow.
+After the corresponding Spawniverse YouTube episode is confirmed public, compare the newly introduced characters with the roster and any outstanding requests. Send the owner only the new character names for which portraits are needed; the owner will supply illustrated portraits. Do not use original-comic crops, generate art yourself, post placeholders, or repeat outstanding requests. Add the dossier after the supplied portrait is approved for site use. Label supplied illustrations separately from original comic artwork, include accurate alt text, preserve spoiler-safe original commentary and link the publisher and verified episode where available. Keep the existing grid and the normal site review and deployment workflow.
 
 ## Storage on every session
 
