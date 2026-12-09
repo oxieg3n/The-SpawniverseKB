@@ -31,3 +31,5 @@ The previous `poweredby.oxieg3n.com/spawniverse/reading-guide/` address is an al
 ## Open implementation facts
 
 Implementation must still establish rendered public availability, exact route behavior, artwork provenance, final public content selection, and measurement availability. These are execution facts to verify, not reasons to ask the owner to repeat the chosen design, domain, or repository split.
+
+**Later Dec 9 design direction:** The updated [Bowery comic homepage](../website/BOWERY-UPDATE.md) replaces the prior wall clock with a fictional interactive Necroplasm meter and adds scoped rain, audio, and comic sections. The published reading-guide path and content remain unchanged.
